@@ -4,6 +4,31 @@ All notable changes to MyBill, the self-hosted billing and automation platform a
 
 Customers install updates from Admin > Utilities > Update MyBill. Licensed customers can also download each release from My Software in the client area at [my.mybill.com.bd](https://my.mybill.com.bd).
 
+## 1.0.29 (2026-11-28)
+
+- License welcome email: new License Activated template with the license key, download link, install guide and a link to manage the license. License products use it automatically, and each product's chosen Welcome Email is now respected.
+- Every email template now includes a client area login link, and new merge fields are available: company.login_url, services/invoices/domains URLs, service.url, domain.url and license.* fields.
+- Invoice, ticket and service links in emails now open the right page in both client area layouts.
+- License services show only the license details and download on their overview page.
+- New public changelog API: GET /api/v1/changelog on the license server.
+
+## 1.0.28 (2026-11-28)
+
+- Installer works well on phones: compact step header with progress bar, no sideways scrolling, wrapped details and a Copy button for the cron line.
+- License and update checks are limited per license instead of per server IP, so many sites on one shared server can update at the same time.
+
+## 1.0.27 (2026-11-28)
+
+- The web installer now uses the official MyBill logo and brand colours, and fits small phone screens.
+
+## 1.0.26 (2026-11-28)
+
+- New web installer: upload MyBill and open /install to check the server, activate the license, connect an empty database and create the admin account without SSH. It locks itself and deletes its own files when done, and never touches a database that already has data. The installation guide in My Software is updated.
+
+## 1.0.25 (2026-11-28)
+
+- Updates now come from the MyBill license server: each site asks with its license key and domain, gets a signed answer and a short-lived private download link. Sites without an active license no longer receive update packages.
+
 ## 1.0.24 (2026-11-28)
 
 - Customers with an active MyBill license can now download the latest release from My Software (also linked on their license and in Help > Downloads), with release notes, SHA-256 checksum, download history and an installation guide. Download links are signed, expire after 10 minutes and are logged.
