@@ -11,7 +11,7 @@
 
 Self-hosted billing and automation: invoices, payments, domains, server provisioning and support in one panel you install on your own server.
 
-[Website](https://mybill.com.bd) · [Pricing](https://mybill.com.bd/pricing) · [Documentation](https://mybill.com.bd/docs) · [API reference](https://mybill.com.bd/api-reference) · [Integrations](https://mybill.com.bd/integrations) · [Contact](https://mybill.com.bd/contact)
+[Website](https://mybill.com.bd) · [Pricing](https://mybill.com.bd/pricing) · [Documentation](https://mybill.com.bd/docs) · [API reference](https://mybill.com.bd/api-reference) · [Integrations](https://mybill.com.bd/integrations) · [Changelog](CHANGELOG.md) · [Contact](https://mybill.com.bd/contact)
 
 <img src="https://mybill.com.bd/screens/dashboard.webp" alt="MyBill admin dashboard" width="100%">
 
