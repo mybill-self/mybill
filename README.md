@@ -11,7 +11,7 @@
 
 Self-hosted billing and automation: invoices, payments, domains, server provisioning and support in one panel you install on your own server.
 
-[Website](https://mybill.com.bd) · [Pricing](https://mybill.com.bd/pricing) · [Documentation](https://mybill.com.bd/docs) · [API reference](https://mybill.com.bd/api-reference) · [Integrations](https://mybill.com.bd/integrations) · [Changelog](CHANGELOG.md) · [Contact](https://mybill.com.bd/contact)
+[Website](https://mybill.com.bd) · [Pricing](https://mybill.com.bd/pricing) · [Documentation](https://mybill.com.bd/docs) · [API reference](https://mybill.com.bd/api-reference) · [Integrations](https://mybill.com.bd/integrations) · [Changelog](https://mybill.com.bd/changelog) · [Contact](https://mybill.com.bd/contact)
 
 <img src="https://mybill.com.bd/screens/dashboard.webp" alt="MyBill admin dashboard" width="100%">
 
@@ -85,20 +85,30 @@ MyBill is self-hosted: it runs on your own server, and client records, invoices 
 
 Every integration is a module, so new servers, registrars and gateways can be added without changing the core. See the full list at [mybill.com.bd/integrations](https://mybill.com.bd/integrations).
 
-## Requirements
+## Installation
+
+MyBill ships with a web installer, so no SSH or command line is needed:
+
+1. Download the latest zip from My Software in the client area at [my.mybill.com.bd](https://my.mybill.com.bd).
+2. Upload and extract it outside `public_html`, and point your billing domain's document root at the `public` folder.
+3. Create an empty MySQL database and user.
+4. Open `https://billing.yourcompany.com/install` and follow the steps: requirements, license, database, admin account and install.
+5. Add the cron job the installer shows, then sign in at `/admin`.
+
+The installer only accepts an empty database and deletes itself when it finishes.
 
 | Component | Version |
 | --- | --- |
-| PHP | 8.3 or newer |
-| Database | MySQL 8 or MariaDB 10.6+ |
-| Web server | Nginx or Apache with HTTPS |
-| Scheduler | One cron entry, every minute |
+| PHP | 8.3 or newer (8.4 recommended) |
+| Database | MySQL 5.7+ or MariaDB 10.3+ |
+| Hosting | cPanel hosting, VPS or dedicated server, with SSL |
+| Scheduler | One cron job, every minute |
 
 ```bash
-* * * * * cd /path/to/mybill && php artisan schedule:run >> /dev/null 2>&1
+* * * * * cd /home/you/mybill && php artisan schedule:run >> /dev/null 2>&1
 ```
 
-Full setup steps are in the [documentation](https://mybill.com.bd/docs).
+Full setup steps are in the [documentation](https://mybill.com.bd/docs). Release notes for every version are in the [changelog](https://mybill.com.bd/changelog).
 
 ## API
 
